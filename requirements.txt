@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+seaborn
+pyfixest==0.50.1
+ipython
+jupyter
